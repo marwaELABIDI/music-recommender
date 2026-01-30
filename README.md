@@ -60,4 +60,8 @@ Combines multiple signals into one final score:
 ## Demo
 The notebook contains a demo that prints **Top-N recommendations** for a given track name (example: “Dance Monkey”), plus diversity stats.
 
+## Presentation
+- Slides (Release): https://github.com/marwaELABIDI/music-recommender/releases
+
+
 
